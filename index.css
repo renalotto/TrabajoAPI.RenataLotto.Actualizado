@@ -1,0 +1,123 @@
+/* ===== Estilos generales ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f1f8e9;
+  color: #2e3b2f;
+  min-height: 100vh;
+}
+
+/* ===== Encabezado ===== */
+.encabezado-principal {
+  background: #2e7d32;
+  color: #ffffff;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.encabezado-principal h1 {
+  font-size: 2.4rem;
+  margin-bottom: 8px;
+}
+
+.encabezado-principal p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* ===== Botón ===== */
+.zona-boton {
+  text-align: center;
+  margin: 32px 0;
+}
+
+#botonMostrarProductos {
+  background: #ef6c00;
+  color: #ffffff;
+  border: none;
+  border-radius: 999px;
+  padding: 14px 36px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.15s, background 0.15s;
+}
+
+#botonMostrarProductos:hover {
+  background: #e65100;
+  transform: translateY(-2px);
+}
+
+/* ===== Contenedor de tarjetas ===== */
+#contenedor {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px 48px;
+}
+
+/* ===== Tarjeta de producto ===== */
+.tarjeta {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.tarjeta:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.tarjeta .emoji {
+  font-size: 4rem;
+  margin-bottom: 12px;
+}
+
+.tarjeta h3 {
+  font-size: 1.4rem;
+  color: #2e7d32;
+  margin-bottom: 4px;
+}
+
+.tarjeta p {
+  font-size: 0.95rem;
+  text-align: left;
+  padding: 6px 0;
+  border-top: 1px solid #e0e8e0;
+}
+
+.tarjeta .nombre-cientifico {
+  font-style: italic;
+  color: #7a8a7b;
+  text-align: center;
+  border-top: none;
+  margin-bottom: 8px;
+}
+
+.tarjeta .descripcion {
+  font-style: italic;
+  line-height: 1.4;
+}
+
+/* ===== Mensaje de error (.catch) ===== */
+.mensaje-error {
+  grid-column: 1 / -1;
+  background: #ffebee;
+  color: #c62828;
+  border: 2px solid #ef9a9a;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  font-weight: 600;
+}
